@@ -4,13 +4,26 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "mocha \"test/**/*.test.js\" --timeout 10000",
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "simulate": "node scripts/simulate.js"
   },
   "keywords": [],
   "type": "commonjs",
   "dependencies": {
+    "better-sqlite3": "^13.2.0",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "nodemon": "^3.1.14"
+    "fs": "^0.0.1-security",
+    "nodemon": "^3.1.14",
+    "socket.io": "^4.8.4",
+    "uuid": "^14.0.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "chai": "^6.3.0",
+    "mocha": "^12.0.3",
+    "supertest": "^7.3.2"
   }
 }
